@@ -25,7 +25,7 @@
 - Aero & Driverless at **McGill Formula Electric**
 - United World College alum
 
-### Current projects
+### Stuff I do
 
 - **Holonet** — Cross-platform low-latency remote desktop computing
 - **Sunshine + Moonlight Wrapper** — All-in-one host, client and VPN for Direct P2P.
@@ -67,7 +67,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
 
-### Beyond the keyboard
+### Other Stuff
 
 - Motorsports 🏎️
 - Photography 📷
@@ -75,7 +75,7 @@
 - Snowboarding 🏂
 - Jazz drumming 🥁
 
-### Justin's Grand Prix
+### My Activity Grand Prix
 
 <p align="center">
   <picture>
