@@ -16,7 +16,7 @@
   <img src="https://komarev.com/ghpvc/?username=sunc11xy&amp;label=PROFILE+VIEWS&amp;color=30343B&amp;style=flat-square" alt="Profile views">
 </p>
 
-### About me
+### About me 🫪
 
 <img align="right" src="mandalorian.png" alt="mandalorian" width="250">
 
@@ -45,14 +45,6 @@
   <img src="https://img.shields.io/badge/HTML-30343B?style=for-the-badge&amp;logo=html5&amp;logoColor=E5E7EB" alt="HTML">
 </p>
 
-- **Tools & environments**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm,qt,git,github,githubactions,apple,windows,cloudflare&amp;theme=dark&amp;perline=9" alt="VS Code, PyCharm, Qt, Git, GitHub, GitHub Actions, macOS, Windows, Cloudflare" width="405">
-  <br>
-  <img src="https://img.shields.io/badge/Xcode-30343B?style=for-the-badge&amp;logo=xcode&amp;logoColor=E5E7EB" alt="Xcode">
-</p>
-
 - **Engineering & robotics**
 
 <p>
@@ -63,7 +55,15 @@
   <img src="https://img.shields.io/badge/SLAM-30343B?style=for-the-badge" alt="SLAM">
 </p>
 
-### Connect
+- **Tools & environments**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,qt,git,github,githubactions,apple,windows,cloudflare&amp;theme=dark&amp;perline=9" alt="VS Code, PyCharm, Qt, Git, GitHub, GitHub Actions, macOS, Windows, Cloudflare" width="405">
+  <br>
+  <img src="https://img.shields.io/badge/Xcode-30343B?style=for-the-badge&amp;logo=xcode&amp;logoColor=E5E7EB" alt="Xcode">
+</p>
+
+### Connect 🤝
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
 
