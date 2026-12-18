@@ -18,7 +18,7 @@
 
 ### About me 🫪
 
-
+<img align="right" src="mandalorian.png" alt="mandalorian" width="250">
 
 - Physics & Computer Science student at **McGill University**
 - Avionics at **McGill Rocket Team**
