@@ -8,7 +8,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="typing-dark.gif">
     <source media="(prefers-color-scheme: light)" srcset="typing-light.gif">
-    <img src="typing-light.gif" alt="Physics and computer science | Software, avionics and motorsport" width="440">
+    <img src="typing-light.gif"
+     alt="Physics and CS @McGill | Robotics, Aerospace, Electronics | Papaya Rule"
+     width="440">
   </picture>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=sunc11xy&amp;label=PROFILE+VIEWS&amp;color=30343B&amp;style=flat-square" alt="Profile views">
