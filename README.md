@@ -34,22 +34,36 @@
 
 ### Stuff I use
 
-**Languages**
+**Languages & markup**
 
 <p>
   <img src="https://img.shields.io/badge/Python-30343B?style=for-the-badge&amp;logo=python&amp;logoColor=E5E7EB" alt="Python">
   <img src="https://img.shields.io/badge/Rust-30343B?style=for-the-badge&amp;logo=rust&amp;logoColor=E5E7EB" alt="Rust">
   <img src="https://img.shields.io/badge/Go-30343B?style=for-the-badge&amp;logo=go&amp;logoColor=E5E7EB" alt="Go">
   <img src="https://img.shields.io/badge/C%2B%2B-30343B?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=E5E7EB" alt="C++">
+  <img src="https://img.shields.io/badge/Swift-30343B?style=for-the-badge&amp;logo=swift&amp;logoColor=E5E7EB" alt="Swift">
+  <img src="https://img.shields.io/badge/HTML-30343B?style=for-the-badge&amp;logo=html5&amp;logoColor=E5E7EB" alt="HTML">
 </p>
 
 **Tools & environments**
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,apple,windows&amp;theme=dark&amp;perline=5" alt="VS Code, Git, GitHub, macOS and Windows" width="225">
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,qt,git,github,githubactions,apple,windows,cloudflare&amp;theme=dark&amp;perline=9" alt="VS Code, PyCharm, Qt, Git, GitHub, GitHub Actions, macOS, Windows, Cloudflare" width="405">
+  <br>
+  <img src="https://img.shields.io/badge/Xcode-30343B?style=for-the-badge&amp;logo=xcode&amp;logoColor=E5E7EB" alt="Xcode">
+</p>
+
+**Engineering & robotics**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=matlab,raspberrypi,autocad,ros,arduino,opencv&amp;theme=dark&amp;perline=6" alt="MATLAB, Raspberry Pi, AutoCAD, ROS, Arduino, OpenCV" width="270">
+  <br>
+  <img src="https://img.shields.io/badge/SOLIDWORKS-30343B?style=for-the-badge" alt="SOLIDWORKS">
+  <img src="https://img.shields.io/badge/Fusion%20360-30343B?style=for-the-badge" alt="Fusion 360">
+  <img src="https://img.shields.io/badge/SLAM-30343B?style=for-the-badge" alt="SLAM">
+</p>
 
 ### Beyond the keyboard
-
-![McLaren](./papaya.gif)
 
 - Motorsports & racing
 - Photography
