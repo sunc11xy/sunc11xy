@@ -23,14 +23,14 @@
 - Physics & Computer Science student at **McGill University**
 - Avionics at **McGill Rocket Team**
 - Aero & Driverless at **McGill Formula Electric**
-- **United World College** alumnus
+- United World College alum
 
 ### Current projects
 
-- **Holonet** — low-latency remote desktop computing and gaming for macOS and Windows.
-- **Sunshine + Moonlight Wrapper** — an all-in-one host, client and VPN for direct peer-to-peer connections.
-- **MRT** — general electronics and avionics codebase.
-- **MFE** — early-stage development of a student Formula driverless system.
+- **Holonet** — Cross-platform low-latency remote desktop computing
+- **Sunshine + Moonlight Wrapper** — All-in-one host, client and VPN for Direct P2P.
+- **MRT** — General electronics and avionics codebase.
+- **MFE** — Early-stage development of a student Formula driverless system.
 
 ### Stuff I use
 
@@ -65,11 +65,11 @@
 
 ### Beyond the keyboard
 
-- Motorsports
-- Photography
-- Basketball
-- Snowboarding
-- Jazz drumming
+- Motorsports 🏎️
+- Photography 📷
+- Basketball 🏀
+- Snowboarding 🏂
+- Jazz drumming 🥁
 
 ### Connect
 
