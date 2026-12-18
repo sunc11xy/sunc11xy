@@ -32,11 +32,9 @@
 - **MRT** — general electronics and avionics codebase.
 - **MFE** — early-stage development of a student Formula driverless system.
 
-<br clear="all">
-
 ### Stuff I use
 
-**Languages & markup**
+- **Languages & markup**
 
 <p>
   <img src="https://img.shields.io/badge/Python-30343B?style=for-the-badge&amp;logo=python&amp;logoColor=E5E7EB" alt="Python">
@@ -47,7 +45,7 @@
   <img src="https://img.shields.io/badge/HTML-30343B?style=for-the-badge&amp;logo=html5&amp;logoColor=E5E7EB" alt="HTML">
 </p>
 
-**Tools & environments**
+- **Tools & environments**
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,pycharm,qt,git,github,githubactions,apple,windows,cloudflare&amp;theme=dark&amp;perline=9" alt="VS Code, PyCharm, Qt, Git, GitHub, GitHub Actions, macOS, Windows, Cloudflare" width="405">
@@ -55,7 +53,7 @@
   <img src="https://img.shields.io/badge/Xcode-30343B?style=for-the-badge&amp;logo=xcode&amp;logoColor=E5E7EB" alt="Xcode">
 </p>
 
-**Engineering & robotics**
+- **Engineering & robotics**
 
 <p>
   <img src="https://skillicons.dev/icons?i=matlab,raspberrypi,autocad,ros,arduino,opencv&amp;theme=dark&amp;perline=6" alt="MATLAB, Raspberry Pi, AutoCAD, ROS, Arduino, OpenCV" width="270">
@@ -67,13 +65,11 @@
 
 ### Beyond the keyboard
 
-- Motorsports & racing
+- Motorsports
 - Photography
 - Basketball
 - Snowboarding
 - Jazz drumming
-
-<br clear="all">
 
 ### Connect
 
