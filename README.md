@@ -16,7 +16,7 @@
 
 ### About me
 
-<img align="right" src="mandalorian.png" alt="Retro pixel-art spacecraft" width="250">
+<img align="right" src="mandalorian.png" alt="mandalorian" width="250">
 
 - Physics & Computer Science student at **McGill University**
 - Avionics at **McGill Rocket Team**
@@ -49,7 +49,7 @@
 
 ### Beyond the keyboard
 
-<img align="right" src="ssfqcog6qy9b1.mp4" alt="Retro papaya-orange racing car animation" width="230">
+![McLaren](./papaya.gif)
 
 - Motorsports & racing
 - Photography
