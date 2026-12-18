@@ -30,7 +30,7 @@
 - **Holonet** — Cross-platform low-latency remote desktop computing
 - **Sunshine + Moonlight Wrapper** — All-in-one host, client and VPN for Direct P2P.
 - **MRT** — General electronics and avionics codebase.
-- **MFE** — Early-stage development of a student Formula driverless system.
+- **MFE** — Early-stage development of student Formula driverless system using SLAM.
 
 ### Stuff I use
 
@@ -63,6 +63,10 @@
   <img src="https://img.shields.io/badge/SLAM-30343B?style=for-the-badge" alt="SLAM">
 </p>
 
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
+
 ### Beyond the keyboard
 
 - Motorsports 🏎️
@@ -70,10 +74,6 @@
 - Basketball 🏀
 - Snowboarding 🏂
 - Jazz drumming 🥁
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
 
 ### Justin's Grand Prix
 
