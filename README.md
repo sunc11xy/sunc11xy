@@ -16,7 +16,7 @@
 
 ### About me
 
-<img align="right" src="starfighter.png" alt="Retro pixel-art spacecraft" width="230">
+<img align="right" src="starfighter.png" alt="Retro pixel-art spacecraft" width="100">
 
 - Physics & Computer Science student at **McGill University**
 - Avionics at **McGill Rocket Team**
