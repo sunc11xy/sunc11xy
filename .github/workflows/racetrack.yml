@@ -1,0 +1,41 @@
+name: Update contribution racetrack
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 7 * * *' # Once daily, UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-racetrack
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate contributions SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 generate_racetrack.py --output-dir .
+      - name: Commit generated images only
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add racetrack-dark.svg racetrack-light.svg
+          if git diff --cached --quiet; then
+            echo 'No changes to the contribution circuit.'
+            exit 0
+          fi
+          git commit -m 'chore: refresh contribution racetrack'
+          git push origin "HEAD:$DEFAULT_BRANCH"
