@@ -2,16 +2,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="nameplate-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="nameplate-light.png">
-    <img src="nameplate-light.png" alt="Justin Sunchen" width="500">
+    <img src="nameplate-light.png" alt="Justin Sunchen" width="300">
   </picture>
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="typing-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="typing-light.gif">
-    <img src="typing-light.gif"
-     alt="Physics and CS @McGill | Robotics, Aerospace, Electronics | Papaya Rule"
-     width="440">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="typing-dark-v3.gif">
+  <source media="(prefers-color-scheme: light)" srcset="typing-light-v3.gif">
+  <img src="typing-light-v3.gif"
+       alt="Physics and CS @McGill | Robotics, Aerospace, Electronics | Papaya Rule"
+       width="440">
+</picture>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=sunc11xy&amp;label=PROFILE+VIEWS&amp;color=30343B&amp;style=flat-square" alt="Profile views">
 </p>
@@ -79,14 +79,14 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
 
-### Singapore Grand Prix
+### Justin's Grand Prix
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="racetrack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="racetrack-light.svg">
     <img src="racetrack-light.svg"
-         alt="Singapore Grand Prix contribution circuit"
+         alt="Justin's Grand Prix contribution circuit"
          width="900">
   </picture>
 </p>
