@@ -62,3 +62,15 @@
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-30343B?style=for-the-badge&logo=linkedin&logoColor=E5E7EB)](https://www.linkedin.com/in/justin-sunchen-6a95a8267/)
+
+### Singapore Grand Prix
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="racetrack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="racetrack-light.svg">
+    <img src="racetrack-light.svg"
+         alt="Singapore Grand Prix contribution circuit"
+         width="900">
+  </picture>
+</p>
